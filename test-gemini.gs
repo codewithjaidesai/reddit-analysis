@@ -8,8 +8,8 @@
  * 4. Check the logs (View > Logs or Ctrl+Enter)
  */
 
-// Your API Key (same as in code.gs)
-const API_KEY = 'AIzaSyACsM5lAgXS16dCathjD3jeKD-yGCsDPws';
+// API key is read from Script Properties (same as code.gs) - never hardcode it here
+const API_KEY = PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY');
 
 /**
  * Test 1: List all available Gemini models

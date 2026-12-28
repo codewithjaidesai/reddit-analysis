@@ -3,7 +3,7 @@
  * Run this to see the EXACT error message
  */
 
-const API_KEY = 'AIzaSyACsM5lAgXS16dCathjD3jeKD-yGCsDPws';
+const API_KEY = PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY');
 
 /**
  * Test gemini-2.5-flash with detailed error logging
